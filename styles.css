@@ -415,7 +415,9 @@ img, svg { display: block; max-width: 100%; }
 }
 .slider__after { z-index: 1; }
 .slider__before svg,
-.slider__after svg { width: 100%; height: 100%; object-fit: cover; }
+.slider__after svg,
+.slider__before img,
+.slider__after img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
 .slider__handle {
   position: absolute;
@@ -482,7 +484,8 @@ img, svg { display: block; max-width: 100%; }
   transform: translateY(-6px) scale(1.01);
   box-shadow: var(--shadow-bloom);
 }
-.gallery__item svg { width: 100%; height: auto; }
+.gallery__item svg,
+.gallery__item img { width: 100%; height: auto; display: block; }
 .gallery__overlay {
   position: absolute;
   inset: 0;
