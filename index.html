@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Momentoon — a digital studio crafting custom cartoonified videos and stories for weddings, digital gifts, and marketing. We transform real moments into living, hand-drawn cartoons.">
+  <title>Momentoon — Your moments, reimagined as living cartoons</title>
+
+  <!-- Fonts: Varela Round (display) + Nunito Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&family=Varela+Round&display=swap" rel="stylesheet">
+
+  <!-- Tailwind via CDN (per ui-styling-standards) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="nav" data-nav aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__brand">
+        <span class="nav__brand-dot" aria-hidden="true"></span>
+        Momentoon
+      </a>
+      <ul class="nav__links">
+        <li><a href="#demo">Demo</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--primary nav__cta-mobile" style="padding: 0.5rem 1.25rem; font-size: 0.875rem;">Start a project</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="blob blob--coral blob--slow"            data-parallax style="width: 420px; height: 420px; top: -80px;  left: -120px;"></div>
+        <div class="blob blob--amber blob--fast blob--delay" data-parallax style="width: 360px; height: 360px; top: 60px;   right: -100px;"></div>
+        <div class="blob blob--peach blob--slow blob--delay2" data-parallax style="width: 300px; height: 300px; bottom: -60px; left: 20%;"></div>
+        <div class="blob blob--rose  blob--fast"              data-parallax style="width: 240px; height: 240px; bottom: 80px;  right: 25%; opacity: 0.35;"></div>
+      </div>
+      <div class="hero__content container-organic">
+        <span class="eyebrow reveal">Digital Studio</span>
+        <h1 class="hero__title reveal reveal--delay-1">
+          Your moments,<br>
+          reimagined as <em>living cartoons</em>
+        </h1>
+        <p class="hero__subtitle reveal reveal--delay-2">
+          We transform real photos and stories into hand-crafted cartoon videos —
+          for weddings, gifts, and brands that deserve to be remembered with warmth.
+        </p>
+        <div class="hero__actions reveal reveal--delay-3">
+          <a href="#contact" class="btn btn--primary btn--lg">Begin your story</a>
+          <a href="#demo" class="btn btn--ghost btn--lg">See the magic</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="hero__scroll-icon"></span>
+      </div>
+    </section>
+
+    <!-- ============ INTERACTIVE DEMO ============ -->
+    <section class="section" id="demo">
+      <div class="container-organic">
+        <div class="text-center reveal" style="text-align: center; margin-bottom: 3rem;">
+          <span class="eyebrow">The Transformation</span>
+          <h2 class="section-title">Drag to watch reality<br>bloom into art</h2>
+          <p class="section-subtitle" style="margin-inline: auto;">
+            Every project begins with a real moment. We redraw it by hand —
+            softening edges, warming colors, and giving it the gentle pulse of a living story.
+          </p>
+        </div>
+
+        <div class="slider reveal" data-slider aria-label="Before and after comparison. Drag the handle to reveal the transformation.">
+          <!-- AFTER (cartoonified) — bottom layer -->
+          <div class="slider__after" data-slider-after>
+            <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cartoonified version of a wedding couple">
+              <defs>
+                <linearGradient id="cartSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%"  stop-color="#FFD4A8"/>
+                  <stop offset="60%" stop-color="#FFE8D0"/>
+                  <stop offset="100%" stop-color="#FFF5E6"/>
+                </linearGradient>
+              </defs>
+              <rect width="600" height="400" fill="url(#cartSky)"/>
+              <!-- sun -->
+              <circle cx="490" cy="80" r="36" fill="#FFCB6A" stroke="#5A4030" stroke-width="3"/>
+              <circle cx="490" cy="80" r="24" fill="#FFE08A"/>
+              <!-- ground -->
+              <ellipse cx="300" cy="400" rx="450" ry="90" fill="#F4C878" stroke="#5A4030" stroke-width="3"/>
+              <!-- distant hills -->
+              <path d="M0 340 Q150 300 300 330 Q450 360 600 320 L600 400 L0 400 Z" fill="#E8B860" stroke="#5A4030" stroke-width="3"/>
+              <!-- floral arch -->
+              <path d="M180 280 Q180 160 300 140 Q420 160 420 280" fill="none" stroke="#7A5A40" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="210" cy="180" r="14" fill="#E85878" stroke="#5A4030" stroke-width="2.5"/>
+              <circle cx="240" cy="155" r="12" fill="#FFB347" stroke="#5A4030" stroke-width="2.5"/>
+              <circle cx="275" cy="142" r="13" fill="#E85878" stroke="#5A4030" stroke-width="2.5"/>
+              <circle cx="325" cy="142" r="13" fill="#FFB347" stroke="#5A4030" stroke-width="2.5"/>
+              <circle cx="360" cy="155" r="12" fill="#E85878" stroke="#5A4030" stroke-width="2.5"/>
+              <circle cx="390" cy="180" r="14" fill="#FFB347" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- leaves -->
+              <ellipse cx="225" cy="170" rx="6" ry="10" fill="#7AB87A" stroke="#5A4030" stroke-width="2" transform="rotate(-20 225 170)"/>
+              <ellipse cx="300" cy="135" rx="6" ry="10" fill="#7AB87A" stroke="#5A4030" stroke-width="2"/>
+              <ellipse cx="375" cy="170" rx="6" ry="10" fill="#7AB87A" stroke="#5A4030" stroke-width="2" transform="rotate(20 375 170)"/>
+              <!-- Person 1 (left, bride) -->
+              <ellipse cx="255" cy="195" rx="26" ry="30" fill="#F4C8A0" stroke="#5A4030" stroke-width="3"/>
+              <!-- hair -->
+              <path d="M228 185 Q228 160 255 158 Q282 160 282 185 Q282 175 278 172 Q270 165 255 165 Q240 165 232 172 Q228 175 228 185 Z" fill="#7A5A3A" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- eyes -->
+              <circle cx="247" cy="195" r="3" fill="#5A4030"/>
+              <circle cx="263" cy="195" r="3" fill="#5A4030"/>
+              <!-- smile -->
+              <path d="M248 207 Q255 213 262 207" fill="none" stroke="#5A4030" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- cheeks -->
+              <circle cx="240" cy="203" r="4" fill="#E85878" opacity="0.5"/>
+              <circle cx="270" cy="203" r="4" fill="#E85878" opacity="0.5"/>
+              <!-- dress -->
+              <path d="M232 225 Q225 290 215 340 L295 340 Q285 290 278 225 Z" fill="#FFF5E6" stroke="#5A4030" stroke-width="3"/>
+              <path d="M232 225 Q225 290 215 340 L295 340 Q285 290 278 225 Z" fill="#FFE8D0" opacity="0.5"/>
+              <!-- veil -->
+              <path d="M230 175 Q220 230 210 280 Q230 270 250 275 Q240 220 245 180 Z" fill="#FFF5E6" stroke="#5A4030" stroke-width="2" opacity="0.8"/>
+              <!-- Person 2 (right, groom) -->
+              <ellipse cx="345" cy="195" rx="26" ry="30" fill="#E8B890" stroke="#5A4030" stroke-width="3"/>
+              <path d="M320 180 Q320 160 345 158 Q370 160 370 180 L370 172 Q360 165 345 165 Q330 165 322 172 Z" fill="#3A2A1A" stroke="#5A4030" stroke-width="2.5"/>
+              <circle cx="337" cy="195" r="3" fill="#5A4030"/>
+              <circle cx="353" cy="195" r="3" fill="#5A4030"/>
+              <path d="M338 207 Q345 213 352 207" fill="none" stroke="#5A4030" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- suit -->
+              <path d="M322 225 Q318 290 312 340 L378 340 Q372 290 368 225 Z" fill="#5A6878" stroke="#5A4030" stroke-width="3"/>
+              <path d="M345 225 L345 340" stroke="#5A4030" stroke-width="2"/>
+              <!-- tie -->
+              <path d="M340 230 L350 230 L352 260 L345 270 L338 260 Z" fill="#E85878" stroke="#5A4030" stroke-width="2"/>
+              <!-- holding hands -->
+              <path d="M278 280 Q300 275 322 280" fill="none" stroke="#5A4030" stroke-width="3" stroke-linecap="round"/>
+              <!-- hearts -->
+              <path d="M150 120 C145 112, 132 112, 132 124 C132 134, 150 144, 150 144 C150 144, 168 134, 168 124 C168 112, 155 112, 150 120 Z" fill="#E85878" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M460 160 C457 154, 448 154, 448 162 C448 169, 460 176, 460 176 C460 176, 472 169, 472 162 C472 154, 463 154, 460 160 Z" fill="#FFB347" stroke="#5A4030" stroke-width="2"/>
+              <!-- sparkles -->
+              <g stroke="#5A4030" stroke-width="2" fill="#FFE08A">
+                <path d="M120 90 L124 100 L134 104 L124 108 L120 118 L116 108 L106 104 L116 100 Z"/>
+                <path d="M520 200 L523 207 L530 210 L523 213 L520 220 L517 213 L510 210 L517 207 Z"/>
+                <path d="M80 250 L83 257 L90 260 L83 263 L80 270 L77 263 L70 260 L77 257 Z"/>
+              </g>
+            </svg>
+          </div>
+          <!-- BEFORE (reference photo) — top layer, clipped -->
+          <div class="slider__before" data-slider-before>
+            <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Reference photo of a wedding couple">
+              <defs>
+                <linearGradient id="photoSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%"  stop-color="#C8D4D8"/>
+                  <stop offset="50%" stop-color="#D8D0C4"/>
+                  <stop offset="100%" stop-color="#E0D4C0"/>
+                </linearGradient>
+                <radialGradient id="photoSkin1" cx="0.5" cy="0.4">
+                  <stop offset="0%" stop-color="#E8C8A4"/>
+                  <stop offset="100%" stop-color="#C89878"/>
+                </radialGradient>
+                <radialGradient id="photoSkin2" cx="0.5" cy="0.4">
+                  <stop offset="0%" stop-color="#D8B898"/>
+                  <stop offset="100%" stop-color="#B88868"/>
+                </radialGradient>
+                <radialGradient id="photoVignette" cx="0.5" cy="0.5">
+                  <stop offset="60%" stop-color="#000000" stop-opacity="0"/>
+                  <stop offset="100%" stop-color="#000000" stop-opacity="0.25"/>
+                </radialGradient>
+              </defs>
+              <rect width="600" height="400" fill="url(#photoSky)"/>
+              <!-- soft sun glow -->
+              <circle cx="490" cy="80" r="50" fill="#E8D8B8" opacity="0.6"/>
+              <circle cx="490" cy="80" r="30" fill="#F0E0C8" opacity="0.5"/>
+              <!-- ground -->
+              <ellipse cx="300" cy="400" rx="450" ry="90" fill="#B8A888"/>
+              <path d="M0 340 Q150 310 300 328 Q450 348 600 318 L600 400 L0 400 Z" fill="#A89878" opacity="0.7"/>
+              <!-- arch (muted) -->
+              <path d="M180 280 Q180 160 300 140 Q420 160 420 280" fill="none" stroke="#8A7A60" stroke-width="5" opacity="0.6"/>
+              <!-- muted flowers -->
+              <circle cx="210" cy="180" r="11" fill="#C89098" opacity="0.7"/>
+              <circle cx="240" cy="155" r="10" fill="#D8A868" opacity="0.7"/>
+              <circle cx="275" cy="142" r="11" fill="#C89098" opacity="0.7"/>
+              <circle cx="325" cy="142" r="11" fill="#D8A868" opacity="0.7"/>
+              <circle cx="360" cy="155" r="10" fill="#C89098" opacity="0.7"/>
+              <circle cx="390" cy="180" r="11" fill="#D8A868" opacity="0.7"/>
+              <!-- Person 1 (bride) — soft, no outlines -->
+              <ellipse cx="255" cy="195" rx="26" ry="30" fill="url(#photoSkin1)"/>
+              <path d="M228 185 Q228 160 255 158 Q282 160 282 185 Q282 175 278 172 Q270 165 255 165 Q240 165 232 172 Q228 175 228 185 Z" fill="#6A4A2A"/>
+              <ellipse cx="247" cy="195" rx="2.5" ry="3" fill="#5A4030"/>
+              <ellipse cx="263" cy="195" rx="2.5" ry="3" fill="#5A4030"/>
+              <path d="M248 207 Q255 212 262 207" fill="none" stroke="#A87868" stroke-width="2"/>
+              <!-- dress -->
+              <path d="M232 225 Q225 290 215 340 L295 340 Q285 290 278 225 Z" fill="#E8E0D4"/>
+              <path d="M232 225 Q225 290 215 340 L295 340 Q285 290 278 225 Z" fill="#D8D0C4" opacity="0.4"/>
+              <path d="M230 175 Q220 230 210 280 Q230 270 250 275 Q240 220 245 180 Z" fill="#F0E8DC" opacity="0.7"/>
+              <!-- Person 2 (groom) -->
+              <ellipse cx="345" cy="195" rx="26" ry="30" fill="url(#photoSkin2)"/>
+              <path d="M320 180 Q320 160 345 158 Q370 160 370 180 L370 172 Q360 165 345 165 Q330 165 322 172 Z" fill="#2A1A0A"/>
+              <ellipse cx="337" cy="195" rx="2.5" ry="3" fill="#3A2A1A"/>
+              <ellipse cx="353" cy="195" rx="2.5" ry="3" fill="#3A2A1A"/>
+              <path d="M338 207 Q345 212 352 207" fill="none" stroke="#886858" stroke-width="2"/>
+              <path d="M322 225 Q318 290 312 340 L378 340 Q372 290 368 225 Z" fill="#6A7888"/>
+              <path d="M340 230 L350 230 L352 260 L345 270 L338 260 Z" fill="#A86878" opacity="0.7"/>
+              <!-- hands -->
+              <path d="M278 280 Q300 276 322 280" fill="none" stroke="#C89878" stroke-width="4" stroke-linecap="round"/>
+              <!-- vignette -->
+              <rect width="600" height="400" fill="url(#photoVignette)"/>
+              <!-- subtle grain -->
+              <rect width="600" height="400" fill="#000000" opacity="0.03"/>
+            </svg>
+          </div>
+          <!-- Handle -->
+          <div class="slider__handle" data-slider-handle>
+            <div class="slider__handle-grip">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 6L4 12L9 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15 6L20 12L15 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <!-- Labels -->
+          <span class="slider__label slider__label--left">Reference</span>
+          <span class="slider__label slider__label--right">Cartoonified</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO GALLERY ============ -->
+    <section class="section" id="work" style="background: var(--background-warm);">
+      <div class="container-organic">
+        <div class="reveal" style="text-align: center; margin-bottom: 3rem;">
+          <span class="eyebrow">Selected Work</span>
+          <h2 class="section-title">A gallery of reimagined moments</h2>
+          <p class="section-subtitle" style="margin-inline: auto;">
+            Each piece below began as a photograph, a memory, or an idea —
+            and grew into a story worth keeping.
+          </p>
+        </div>
+
+        <div class="gallery">
+          <!-- 1. Wedding -->
+          <div class="gallery__item reveal">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wedding animation still">
+              <rect width="400" height="300" fill="#FFE8D0"/>
+              <circle cx="320" cy="60" r="28" fill="#FFCB6A" stroke="#5A4030" stroke-width="2.5"/>
+              <ellipse cx="200" cy="300" rx="280" ry="60" fill="#F4C878" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- arch -->
+              <path d="M120 220 Q120 110 200 95 Q280 110 280 220" fill="none" stroke="#7A5A40" stroke-width="5"/>
+              <circle cx="140" cy="130" r="10" fill="#E85878" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="170" cy="110" r="9" fill="#FFB347" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="200" cy="100" r="10" fill="#E85878" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="230" cy="110" r="9" fill="#FFB347" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="260" cy="130" r="10" fill="#E85878" stroke="#5A4030" stroke-width="2"/>
+              <!-- couple -->
+              <ellipse cx="175" cy="155" rx="18" ry="22" fill="#F4C8A0" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M157 148 Q157 132 175 130 Q193 132 193 148 Q193 142 190 140 Q183 135 175 135 Q167 135 160 140 Q157 142 157 148 Z" fill="#7A5A3A" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="169" cy="155" r="2" fill="#5A4030"/>
+              <circle cx="181" cy="155" r="2" fill="#5A4030"/>
+              <path d="M170 165 Q175 169 180 165" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <path d="M160 178 Q156 220 150 250 L200 250 Q196 220 190 178 Z" fill="#FFF5E6" stroke="#5A4030" stroke-width="2.5"/>
+              <ellipse cx="225" cy="155" rx="18" ry="22" fill="#E8B890" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M207 148 Q207 132 225 130 Q243 132 243 148 L243 142 Q236 135 225 135 Q214 135 207 142 Z" fill="#3A2A1A" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="219" cy="155" r="2" fill="#5A4030"/>
+              <circle cx="231" cy="155" r="2" fill="#5A4030"/>
+              <path d="M220 165 Q225 169 230 165" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <path d="M210 178 Q206 220 202 250 L248 250 Q244 220 240 178 Z" fill="#5A6878" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M190 220 Q200 218 210 220" fill="none" stroke="#5A4030" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- hearts -->
+              <path d="M100 80 C97 75, 90 75, 90 82 C90 88, 100 93, 100 93 C100 93, 110 88, 110 82 C110 75, 103 75, 100 80 Z" fill="#E85878" stroke="#5A4030" stroke-width="2"/>
+              <path d="M310 180 C308 176, 303 176, 303 181 C303 185, 310 188, 310 188 C310 188, 317 185, 317 181 C317 176, 312 176, 310 180 Z" fill="#FFB347" stroke="#5A4030" stroke-width="1.5"/>
+            </svg>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-title">Sarah &amp; James</span>
+              <span class="gallery__overlay-tag">Wedding Animation</span>
+            </div>
+          </div>
+
+          <!-- 2. Birthday Gift -->
+          <div class="gallery__item reveal reveal--delay-1">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Birthday gift animation still">
+              <rect width="400" height="300" fill="#FFF0E0"/>
+              <ellipse cx="200" cy="300" rx="260" ry="50" fill="#F4C878" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- balloons -->
+              <ellipse cx="90" cy="80" rx="28" ry="34" fill="#E85878" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M90 114 L86 124 L94 124 Z" fill="#E85878" stroke="#5A4030" stroke-width="2"/>
+              <path d="M90 124 Q95 150 85 180" fill="none" stroke="#5A4030" stroke-width="1.5"/>
+              <ellipse cx="310" cy="70" rx="28" ry="34" fill="#FFB347" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M310 104 L306 114 L314 114 Z" fill="#FFB347" stroke="#5A4030" stroke-width="2"/>
+              <path d="M310 114 Q315 140 305 170" fill="none" stroke="#5A4030" stroke-width="1.5"/>
+              <!-- person -->
+              <ellipse cx="200" cy="140" rx="22" ry="26" fill="#F4C8A0" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M178 132 Q178 112 200 110 Q222 112 222 132 Q222 124 218 122 Q210 116 200 116 Q190 116 182 122 Q178 124 178 132 Z" fill="#5A3A2A" stroke="#5A4030" stroke-width="2"/>
+              <!-- party hat -->
+              <path d="M188 110 L200 78 L212 110 Z" fill="#7AB87A" stroke="#5A4030" stroke-width="2.5"/>
+              <circle cx="200" cy="78" r="5" fill="#E85878" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="192" cy="140" r="2" fill="#5A4030"/>
+              <circle cx="208" cy="140" r="2" fill="#5A4030"/>
+              <path d="M193 152 Q200 158 207 152" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="185" cy="150" r="3.5" fill="#E85878" opacity="0.5"/>
+              <circle cx="215" cy="150" r="3.5" fill="#E85878" opacity="0.5"/>
+              <!-- body -->
+              <path d="M178 166 Q174 220 170 260 L230 260 Q226 220 222 166 Z" fill="#7AB8E0" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- cake -->
+              <rect x="170" y="230" width="60" height="30" rx="4" fill="#FFF5E6" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M170 240 Q200 246 230 240" fill="none" stroke="#E85878" stroke-width="3"/>
+              <rect x="196" y="215" width="8" height="18" fill="#FFB347" stroke="#5A4030" stroke-width="2"/>
+              <path d="M200 210 Q198 206 200 202 Q202 206 200 210" fill="#FF6B47" stroke="#5A4030" stroke-width="1.5"/>
+              <!-- sparkles -->
+              <path d="M140 50 L143 58 L151 61 L143 64 L140 72 L137 64 L129 61 L137 58 Z" fill="#FFB347" stroke="#5A4030" stroke-width="1.5"/>
+              <path d="M260 120 L262 126 L268 128 L262 130 L260 136 L258 130 L252 128 L258 126 Z" fill="#E85878" stroke="#5A4030" stroke-width="1.5"/>
+            </svg>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-title">Maya's 60th</span>
+              <span class="gallery__overlay-tag">Digital Gift</span>
+            </div>
+          </div>
+
+          <!-- 3. Marketing -->
+          <div class="gallery__item reveal reveal--delay-2">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Marketing animation still">
+              <rect width="400" height="300" fill="#FFE8E0"/>
+              <ellipse cx="200" cy="300" rx="280" ry="55" fill="#F4B878" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- character -->
+              <ellipse cx="160" cy="150" rx="22" ry="26" fill="#E8B890" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M138 142 Q138 122 160 120 Q182 122 182 142 Q182 134 178 132 Q170 126 160 126 Q150 126 142 132 Q138 134 138 142 Z" fill="#4A3A2A" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="152" cy="150" r="2" fill="#5A4030"/>
+              <circle cx="168" cy="150" r="2" fill="#5A4030"/>
+              <path d="M153 162 Q160 168 167 162" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <path d="M138 176 Q134 230 130 270 L190 270 Q186 230 182 176 Z" fill="#E85878" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- arm holding product -->
+              <path d="M182 190 Q210 185 235 175" fill="none" stroke="#E8B890" stroke-width="8" stroke-linecap="round"/>
+              <path d="M182 190 Q210 185 235 175" fill="none" stroke="#5A4030" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- product box -->
+              <rect x="235" y="140" width="70" height="70" rx="8" fill="#FFB347" stroke="#5A4030" stroke-width="3"/>
+              <rect x="245" y="150" width="50" height="20" rx="3" fill="#FFF5E6" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="270" cy="185" r="12" fill="#E85878" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M265 185 L269 189 L276 181" fill="none" stroke="#FFF5E6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- sparkles around product -->
+              <path d="M320 130 L323 138 L331 141 L323 144 L320 152 L317 144 L309 141 L317 138 Z" fill="#FFCB6A" stroke="#5A4030" stroke-width="1.5"/>
+              <path d="M225 110 L227 115 L232 117 L227 119 L225 124 L223 119 L218 117 L223 115 Z" fill="#E85878" stroke="#5A4030" stroke-width="1.5"/>
+              <path d="M340 200 L342 206 L348 208 L342 210 L340 216 L338 210 L332 208 L338 206 Z" fill="#FFCB6A" stroke="#5A4030" stroke-width="1.5"/>
+              <!-- arrow up (growth) -->
+              <path d="M60 250 L60 200 L45 200 L70 170 L95 200 L80 200 L80 250 Z" fill="#7AB87A" stroke="#5A4030" stroke-width="2.5"/>
+            </svg>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-title">Bloom Cosmetics</span>
+              <span class="gallery__overlay-tag">Marketing Campaign</span>
+            </div>
+          </div>
+
+          <!-- 4. Anniversary -->
+          <div class="gallery__item reveal">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Anniversary animation still">
+              <defs>
+                <linearGradient id="annivSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#3A4A6A"/>
+                  <stop offset="100%" stop-color="#7A6890"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="300" fill="url(#annivSky)"/>
+              <!-- moon -->
+              <circle cx="320" cy="70" r="32" fill="#FFE8A8" stroke="#5A4030" stroke-width="2.5"/>
+              <circle cx="312" cy="65" r="6" fill="#E8C878" opacity="0.5"/>
+              <circle cx="328" cy="78" r="4" fill="#E8C878" opacity="0.5"/>
+              <!-- stars -->
+              <circle cx="60" cy="50" r="2" fill="#FFE8A8"/>
+              <circle cx="100" cy="80" r="1.5" fill="#FFE8A8"/>
+              <circle cx="200" cy="40" r="2" fill="#FFE8A8"/>
+              <circle cx="260" cy="90" r="1.5" fill="#FFE8A8"/>
+              <circle cx="50" cy="120" r="1.5" fill="#FFE8A8"/>
+              <!-- ground -->
+              <ellipse cx="200" cy="300" rx="260" ry="50" fill="#5A4868" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- dancing couple -->
+              <ellipse cx="170" cy="155" rx="18" ry="22" fill="#F4C8A0" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M152 148 Q152 130 170 128 Q188 130 188 148 Q188 140 184 138 Q176 132 170 132 Q164 132 156 138 Q152 140 152 148 Z" fill="#8A6A4A" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="164" cy="155" r="2" fill="#5A4030"/>
+              <circle cx="176" cy="155" r="2" fill="#5A4030"/>
+              <path d="M165 167 Q170 171 175 167" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <path d="M152 178 Q145 210 140 250 L200 250 Q195 210 188 178 Z" fill="#E85878" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- arm raised -->
+              <path d="M188 185 Q210 165 225 145" fill="none" stroke="#F4C8A0" stroke-width="7" stroke-linecap="round"/>
+              <path d="M188 185 Q210 165 225 145" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <ellipse cx="230" cy="155" rx="18" ry="22" fill="#E8B890" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M212 148 Q212 130 230 128 Q248 130 248 148 L248 140 Q241 132 230 132 Q219 132 212 140 Z" fill="#3A2A1A" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="224" cy="155" r="2" fill="#5A4030"/>
+              <circle cx="236" cy="155" r="2" fill="#5A4030"/>
+              <path d="M225 167 Q230 171 235 167" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <path d="M212 178 Q205 210 200 250 L260 250 Q255 210 248 178 Z" fill="#5A6878" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- holding hands -->
+              <path d="M188 200 Q210 200 212 200" fill="none" stroke="#5A4030" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- music notes -->
+              <circle cx="80" cy="160" r="5" fill="#FFE8A8" stroke="#5A4030" stroke-width="1.5"/>
+              <rect x="84" y="135" width="2" height="28" fill="#5A4030"/>
+              <circle cx="110" cy="180" r="5" fill="#FFE8A8" stroke="#5A4030" stroke-width="1.5"/>
+              <rect x="114" y="155" width="2" height="28" fill="#5A4030"/>
+              <path d="M86 135 Q100 130 116 155" fill="none" stroke="#5A4030" stroke-width="2"/>
+            </svg>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-title">50 Years Together</span>
+              <span class="gallery__overlay-tag">Anniversary Special</span>
+            </div>
+          </div>
+
+          <!-- 5. Family Portrait -->
+          <div class="gallery__item reveal reveal--delay-1">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Family portrait animation still">
+              <rect width="400" height="300" fill="#E8F0E0"/>
+              <!-- house -->
+              <path d="M250 180 L250 130 L300 100 L350 130 L350 180 Z" fill="#FFE8C8" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M245 185 L300 135 L355 185 L355 190 L245 190 Z" fill="#E85878" stroke="#5A4030" stroke-width="2.5"/>
+              <rect x="285" y="150" width="30" height="35" rx="3" fill="#7A5A40" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="310" cy="168" r="2" fill="#FFE08A"/>
+              <rect x="258" y="150" width="18" height="18" fill="#A8D8E8" stroke="#5A4030" stroke-width="2"/>
+              <rect x="324" y="150" width="18" height="18" fill="#A8D8E8" stroke="#5A4030" stroke-width="2"/>
+              <!-- sun -->
+              <circle cx="60" cy="60" r="22" fill="#FFCB6A" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- ground -->
+              <ellipse cx="200" cy="300" rx="280" ry="50" fill="#B8D8A8" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- family -->
+              <!-- parent 1 -->
+              <ellipse cx="110" cy="160" rx="18" ry="22" fill="#F4C8A0" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M92 152 Q92 134 110 132 Q128 134 128 152 Q128 144 124 142 Q116 136 110 136 Q104 136 96 142 Q92 144 92 152 Z" fill="#5A3A2A" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="104" cy="160" r="2" fill="#5A4030"/>
+              <circle cx="116" cy="160" r="2" fill="#5A4030"/>
+              <path d="M105 172 Q110 176 115 172" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <path d="M92 182 Q88 230 84 270 L136 270 Q132 230 128 182 Z" fill="#7AB8E0" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- parent 2 -->
+              <ellipse cx="170" cy="165" rx="16" ry="20" fill="#E8B890" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M154 158 Q154 140 170 138 Q186 140 186 158 Q186 150 182 148 Q174 142 170 142 Q166 142 158 148 Q154 150 154 158 Z" fill="#3A2A1A" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="164" cy="165" r="2" fill="#5A4030"/>
+              <circle cx="176" cy="165" r="2" fill="#5A4030"/>
+              <path d="M165 176 Q170 180 175 176" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <path d="M154 185 Q150 225 146 260 L194 260 Q190 225 186 185 Z" fill="#E85878" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- child -->
+              <ellipse cx="215" cy="195" rx="13" ry="16" fill="#F4C8A0" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M202 188 Q202 174 215 172 Q228 174 228 188 Q228 182 225 180 Q220 175 215 175 Q210 175 205 180 Q202 182 202 188 Z" fill="#7A5A3A" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="210" cy="195" r="1.5" fill="#5A4030"/>
+              <circle cx="220" cy="195" r="1.5" fill="#5A4030"/>
+              <path d="M211 204 Q215 207 219 204" fill="none" stroke="#5A4030" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M202 211 Q199 240 196 270 L234 270 Q231 240 228 211 Z" fill="#7AB87A" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- baby -->
+              <ellipse cx="255" cy="215" rx="11" ry="13" fill="#E8B890" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M244 208 Q244 196 255 194 Q266 196 266 208 Q266 202 263 200 Q258 196 255 196 Q252 196 247 200 Q244 202 244 208 Z" fill="#8A6A4A" stroke="#5A4030" stroke-width="1.5"/>
+              <circle cx="251" cy="215" r="1.5" fill="#5A4030"/>
+              <circle cx="259" cy="215" r="1.5" fill="#5A4030"/>
+              <path d="M252 222 Q255 225 258 222" fill="none" stroke="#5A4030" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M244 228 Q242 250 240 270 L270 270 Q268 250 266 228 Z" fill="#FFB347" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- hearts -->
+              <path d="M140 110 C137 105, 130 105, 130 112 C130 118, 140 123, 140 123 C140 123, 150 118, 150 112 C150 105, 143 105, 140 110 Z" fill="#E85878" stroke="#5A4030" stroke-width="2"/>
+            </svg>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-title">The Chen Family</span>
+              <span class="gallery__overlay-tag">Family Portrait</span>
+            </div>
+          </div>
+
+          <!-- 6. Pet Cartoon -->
+          <div class="gallery__item reveal reveal--delay-2">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pet cartoon animation still">
+              <rect width="400" height="300" fill="#FFF5E6"/>
+              <ellipse cx="200" cy="300" rx="280" ry="50" fill="#F4C878" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- person kneeling -->
+              <ellipse cx="160" cy="150" rx="20" ry="24" fill="#F4C8A0" stroke="#5A4030" stroke-width="2.5"/>
+              <path d="M140 142 Q140 122 160 120 Q180 122 180 142 Q180 134 176 132 Q168 126 160 126 Q152 126 144 132 Q140 134 140 142 Z" fill="#6A4A2A" stroke="#5A4030" stroke-width="2"/>
+              <circle cx="153" cy="150" r="2" fill="#5A4030"/>
+              <circle cx="167" cy="150" r="2" fill="#5A4030"/>
+              <path d="M154 162 Q160 167 166 162" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="146" cy="158" r="3" fill="#E85878" opacity="0.5"/>
+              <circle cx="174" cy="158" r="3" fill="#E85878" opacity="0.5"/>
+              <path d="M140 174 Q135 210 130 250 L190 250 Q185 210 180 174 Z" fill="#7AB8E0" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- arms hugging dog -->
+              <path d="M180 190 Q210 195 235 200" fill="none" stroke="#F4C8A0" stroke-width="8" stroke-linecap="round"/>
+              <path d="M180 190 Q210 195 235 200" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <path d="M140 195 Q155 210 175 215" fill="none" stroke="#F4C8A0" stroke-width="8" stroke-linecap="round"/>
+              <path d="M140 195 Q155 210 175 215" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <!-- dog -->
+              <ellipse cx="250" cy="210" rx="45" ry="32" fill="#D8A868" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- dog head -->
+              <ellipse cx="290" cy="195" rx="28" ry="25" fill="#D8A868" stroke="#5A4030" stroke-width="2.5"/>
+              <!-- ears -->
+              <ellipse cx="272" cy="175" rx="10" ry="18" fill="#B88848" stroke="#5A4030" stroke-width="2" transform="rotate(-20 272 175)"/>
+              <ellipse cx="308" cy="175" rx="10" ry="18" fill="#B88848" stroke="#5A4030" stroke-width="2" transform="rotate(20 308 175)"/>
+              <!-- eyes -->
+              <circle cx="283" cy="192" r="3" fill="#5A4030"/>
+              <circle cx="297" cy="192" r="3" fill="#5A4030"/>
+              <!-- nose -->
+              <ellipse cx="290" cy="202" rx="4" ry="3" fill="#3A2A1A"/>
+              <!-- mouth -->
+              <path d="M286 207 Q290 212 294 207" fill="none" stroke="#5A4030" stroke-width="2" stroke-linecap="round"/>
+              <!-- tongue -->
+              <path d="M288 210 Q290 216 292 210" fill="#E85878" stroke="#5A4030" stroke-width="1.5"/>
+              <!-- tail -->
+              <path d="M208 200 Q185 180 175 160" fill="none" stroke="#D8A868" stroke-width="12" stroke-linecap="round"/>
+              <path d="M208 200 Q185 180 175 160" fill="none" stroke="#5A4030" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- legs -->
+              <rect x="225" y="230" width="12" height="20" rx="4" fill="#D8A868" stroke="#5A4030" stroke-width="2"/>
+              <rect x="265" y="230" width="12" height="20" rx="4" fill="#D8A868" stroke="#5A4030" stroke-width="2"/>
+              <!-- hearts -->
+              <path d="M320 130 C317 125, 310 125, 310 132 C310 138, 320 143, 320 143 C320 143, 330 138, 330 132 C330 125, 323 125, 320 130 Z" fill="#E85878" stroke="#5A4030" stroke-width="2"/>
+              <path d="M80 100 C78 96, 73 96, 73 101 C73 105, 80 108, 80 108 C80 108, 87 105, 87 101 C87 96, 82 96, 80 100 Z" fill="#FFB347" stroke="#5A4030" stroke-width="1.5"/>
+              <!-- sparkles -->
+              <path d="M340 180 L343 188 L351 191 L343 194 L340 202 L337 194 L329 191 L337 188 Z" fill="#FFCB6A" stroke="#5A4030" stroke-width="1.5"/>
+            </svg>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-title">Buddy &amp; Me</span>
+              <span class="gallery__overlay-tag">Pet Cartoon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process">
+      <div class="container-organic">
+        <div class="reveal" style="text-align: center; margin-bottom: 3rem;">
+          <span class="eyebrow">How It Works</span>
+          <h2 class="section-title">From moment to memory<br>in three gentle steps</h2>
+        </div>
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <div class="process-step__num">1</div>
+            <h3 class="process-step__title">Share your moment</h3>
+            <p class="process-step__text">
+              Send us your photo, story, or brief. Tell us the feeling you want to capture —
+              the warmth, the humor, the tenderness. The more you share, the more personal the result.
+            </p>
+          </div>
+          <div class="process-step reveal reveal--delay-1">
+            <div class="process-step__num">2</div>
+            <h3 class="process-step__title">We craft your cartoon</h3>
+            <p class="process-step__text">
+              Our artists redraw every frame by hand, infusing it with warmth and character.
+              Colors are softened, shapes are rounded, and your moment begins to breathe.
+            </p>
+          </div>
+          <div class="process-step reveal reveal--delay-2">
+            <div class="process-step__num">3</div>
+            <h3 class="process-step__title">Receive your story</h3>
+            <p class="process-step__text">
+              We deliver your cartoon video, ready to share. One revision is included
+              to ensure every detail feels just right — because stories deserve to be told well.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section" id="pricing" style="background: var(--background-warm);">
+      <div class="container-organic">
+        <div class="reveal" style="text-align: center; margin-bottom: 3rem;">
+          <span class="eyebrow">Pricing</span>
+          <h2 class="section-title">Thoughtful packages<br>for every story</h2>
+          <p class="section-subtitle" style="margin-inline: auto;">
+            Transparent pricing by video length and visual style.
+            Every package includes one revision to ensure your story feels just right.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1: Petal -->
+          <div class="pricing-card reveal">
+            <h3 class="pricing-card__name">Petal</h3>
+            <p class="pricing-card__meta">15 seconds &middot; Simple style</p>
+            <div class="pricing-card__price">$149</div>
+            <p class="pricing-card__price-period">one-time payment</p>
+            <p class="pricing-card__desc">A gentle introduction — perfect for short social moments and sweet digital greetings.</p>
+            <span class="pricing-card__revision">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              1 revision included
+            </span>
+            <ul class="pricing-card__features">
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> 1 character, simple background</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Music from our library</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> 5-day delivery</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> MP4 1080p + social cut</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary">Choose Petal</a>
+          </div>
+
+          <!-- Tier 2: Bloom (FEATURED) -->
+          <div class="pricing-card pricing-card--featured reveal reveal--delay-1">
+            <span class="pricing-card__badge">Most loved</span>
+            <h3 class="pricing-card__name">Bloom</h3>
+            <p class="pricing-card__meta">30 seconds &middot; Classic style</p>
+            <div class="pricing-card__price">$299</div>
+            <p class="pricing-card__price-period">one-time payment</p>
+            <p class="pricing-card__desc">Our most popular package — rich enough for wedding highlights and milestone gifts.</p>
+            <span class="pricing-card__revision">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              1 revision included
+            </span>
+            <ul class="pricing-card__features">
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Up to 2 characters, custom background</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Licensed music track</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> 7-day delivery</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> MP4 1080p + social cut + key stills</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary">Choose Bloom</a>
+          </div>
+
+          <!-- Tier 3: Bouquet -->
+          <div class="pricing-card reveal reveal--delay-2">
+            <h3 class="pricing-card__name">Bouquet</h3>
+            <p class="pricing-card__meta">60 seconds &middot; Premium style</p>
+            <div class="pricing-card__price">$549</div>
+            <p class="pricing-card__price-period">one-time payment</p>
+            <p class="pricing-card__desc">A fuller story — detailed scenes, multiple characters, and custom sound design.</p>
+            <span class="pricing-card__revision">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              1 revision included
+            </span>
+            <ul class="pricing-card__features">
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Up to 4 characters, detailed custom scene</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Custom sound design</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> 10-day delivery</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> MP4 1080p + social cut + key stills</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary">Choose Bouquet</a>
+          </div>
+
+          <!-- Tier 4: Garden -->
+          <div class="pricing-card reveal reveal--delay-3">
+            <h3 class="pricing-card__name">Garden</h3>
+            <p class="pricing-card__meta">90+ seconds &middot; Signature style</p>
+            <div class="pricing-card__price">$899</div>
+            <p class="pricing-card__price-period">one-time payment</p>
+            <p class="pricing-card__desc">The complete experience — original music, voiceover, and a fully realized world.</p>
+            <span class="pricing-card__revision">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              1 revision included
+            </span>
+            <ul class="pricing-card__features">
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Unlimited characters, full custom environment</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Original music composition + voiceover</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> 14-day delivery</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> MP4 1080p + social cut + all source stills</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary">Choose Garden</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section" id="testimonials">
+      <div class="container-organic">
+        <div class="reveal" style="text-align: center; margin-bottom: 3rem;">
+          <span class="eyebrow">Kind Words</span>
+          <h2 class="section-title">Stories told well,<br>remembered warmly</h2>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial reveal">
+            <p class="testimonial__quote">
+              We gave Momentoon our wedding photos and received back something that made us cry happy tears. Every frame felt like us, only softer and more beautiful.
+            </p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" style="background: var(--gradient-bloom);">S</div>
+              <div>
+                <div class="testimonial__name">Sarah &amp; James</div>
+                <div class="testimonial__role">Wedding Animation</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial reveal reveal--delay-1">
+            <p class="testimonial__quote">
+              I commissioned a cartoon of my mom for her 60th birthday. When she saw it, she laughed and cried at the same time. That's a gift no one else could have given her.
+            </p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" style="background: var(--gradient-warm);">M</div>
+              <div>
+                <div class="testimonial__name">Maya R.</div>
+                <div class="testimonial__role">Digital Gift</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial reveal reveal--delay-2">
+            <p class="testimonial__quote">
+              Our brand needed something that didn't feel like another ad. Momentoon gave us a story — warm, human, and unmistakably ours. Engagement tripled.
+            </p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar" style="background: linear-gradient(135deg, var(--rose-400), var(--coral-400));">D</div>
+              <div>
+                <div class="testimonial__name">David Chen</div>
+                <div class="testimonial__role">Marketing Director</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq" style="background: var(--background-warm);">
+      <div class="container-organic">
+        <div class="reveal" style="text-align: center; margin-bottom: 3rem;">
+          <span class="eyebrow">Questions</span>
+          <h2 class="section-title">Before we begin</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item reveal" data-faq-item>
+            <button class="faq-item__question" data-faq-question aria-controls="faq-1">
+              <span>How does the process work?</span>
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" data-faq-answer id="faq-1">
+              <div class="faq-item__answer-inner">
+                You share your photo or brief, we hand-draw your cartoon, and you receive the finished video. One revision is included at every tier so you can refine the result until it feels right.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal" data-faq-item>
+            <button class="faq-item__question" data-faq-question aria-controls="faq-2">
+              <span>What do you need from me to start?</span>
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" data-faq-answer id="faq-2">
+              <div class="faq-item__answer-inner">
+                A reference photo or description, the story or feeling you want to capture, and any style preferences. The more you share about the moment and its meaning, the more personal the result becomes.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal" data-faq-item>
+            <button class="faq-item__question" data-faq-question aria-controls="faq-3">
+              <span>How long does delivery take?</span>
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" data-faq-answer id="faq-3">
+              <div class="faq-item__answer-inner">
+                Delivery ranges from 5 to 14 days depending on your package. You'll see the estimated timeline for each tier before you commit. Need it sooner? Mention your deadline in the contact form and we'll do our best to accommodate.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal" data-faq-item>
+            <button class="faq-item__question" data-faq-question aria-controls="faq-4">
+              <span>What does &ldquo;one revision&rdquo; include?</span>
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" data-faq-answer id="faq-4">
+              <div class="faq-item__answer-inner">
+                One round of changes to the completed video — adjustments to colors, timing, small details, or music. Major reanimation isn't included, but we'll work closely with you to get every detail right the first time.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal" data-faq-item>
+            <button class="faq-item__question" data-faq-question aria-controls="faq-5">
+              <span>What formats do I receive?</span>
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" data-faq-answer id="faq-5">
+              <div class="faq-item__answer-inner">
+                Your final video arrives in MP4 (1080p) and a social-optimized version sized for Instagram, TikTok, and Facebook. You'll also receive source stills from key frames, perfect for prints, invitations, or keepsakes.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item reveal" data-faq-item>
+            <button class="faq-item__question" data-faq-question aria-controls="faq-6">
+              <span>Do you work with clients internationally?</span>
+              <span class="faq-item__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer" data-faq-answer id="faq-6">
+              <div class="faq-item__answer-inner">
+                Yes. We work remotely and have created cartoons for clients across four continents. All communication happens over email, and we'll schedule a video call if your project needs one. Everything is in English.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT FORM ============ -->
+    <section class="section" id="contact">
+      <div class="container-organic">
+        <div class="contact-wrap">
+          <div class="contact-info reveal">
+            <span class="eyebrow">Let's Begin</span>
+            <h2 class="contact-info__title">Tell us about your moment</h2>
+            <p class="contact-info__text">
+              Share a few details and we'll reply within two days to start the conversation.
+              No pressure, no obligation — just the first gentle step toward your story.
+            </p>
+            <div class="contact-info__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 7l9 6 9-6M3 7v10a2 2 0 002 2h14a2 2 0 002-2V7M3 7l2-2h14l2 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              hello@momentoon.studio
+            </div>
+            <div class="contact-info__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Reply within 2 business days
+            </div>
+            <div class="contact-info__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Working with clients worldwide
+            </div>
+          </div>
+
+          <form class="form reveal reveal--delay-1" data-form novalidate>
+            <div class="form__field">
+              <label class="form__label" for="name">Your name</label>
+              <input class="form__input" type="text" id="name" name="name" placeholder="Jane Doe" required autocomplete="name">
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="email">Email address</label>
+              <input class="form__input" type="email" id="email" name="email" placeholder="jane@example.com" required autocomplete="email">
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="project">Project type</label>
+              <select class="form__select" id="project" name="project" required>
+                <option value="" disabled selected>Choose one…</option>
+                <option value="wedding">Wedding animation</option>
+                <option value="gift">Digital gift</option>
+                <option value="marketing">Marketing material</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="message">Tell us about your moment</label>
+              <textarea class="form__textarea" id="message" name="message" placeholder="The story, the feeling, the deadline…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg form__submit" data-form-submit>Send your story</button>
+            <div class="form__success" data-form-success>
+              Thank you — your story is on its way. We'll reply within two days.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container-organic">
+      <div class="footer__brand">
+        <span class="nav__brand-dot" aria-hidden="true"></span>
+        Momentoon
+      </div>
+      <p class="footer__tagline">Your moments, reimagined as living cartoons.</p>
+      <div class="footer__links">
+        <a href="#demo">Demo</a>
+        <a href="#work">Work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Momentoon Studio. Crafted with warmth.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
